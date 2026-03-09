@@ -1,0 +1,14 @@
+## Resources
+1. [Hackviser](https://hackviser.com/tactics/pentesting/web/file-upload)
+2. [Portswigger](https://portswigger.net/web-security/file-upload)
+3. [vaadata](https://www.vaadata.com/blog/file-upload-vulnerabilities-and-security-best-practices/)
+4. [owasp.org](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html)
+5. [hackthebox](https://academy.hackthebox.com/course/preview/file-upload-attacks)
+6. [Cobalt.io](https://www.cobalt.io/blog/file-upload-vulnerabilities)\
+7. https://owasp.org/www-community/vulnerabilities/Unrestricted_File_Upload
+8. https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master/Upload%20Insecure%20Files
+9. https://book.hacktricks.xyz/pentesting-web/file-upload
+10. https://www.intigriti.com/researchers/blog/hacking-tools/insecure-file-uploads-a-complete-guide-to-finding-advanced-file-upload-vulnerabilities
+11. https://youtu.be/YAFVGQ-lBoM
+12. https://youtu.be/I8k_ganACio
+13. https://www.infosecinstitute.com/resources/hacking/file-upload-vulnerabilities/
